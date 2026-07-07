@@ -1,0 +1,24 @@
+{
+  "name": "tylec1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev":"ts-node src/index.ts",
+    "start:prod":"node .",
+    "start:build":"rimraf dist && tsc",
+    "start":"nodemon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
