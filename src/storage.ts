@@ -14,5 +14,5 @@ private item:T[]=[];
   getAll():T[]{
     return this.item
   }
-  
+
 }
